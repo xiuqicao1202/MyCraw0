@@ -1,0 +1,15 @@
+2025-08-06 14:31:49,327 - INFO - ====== WebDriver manager ======
+2025-08-06 14:31:49,477 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:31:51,239 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:31:52,692 - INFO - There is no [mac64] chromedriver "138.0.7204.183" for browser google-chrome "138.0.7204" in cache
+2025-08-06 14:31:52,698 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:31:57,184 - INFO - WebDriver version 138.0.7204.183 selected
+2025-08-06 14:31:57,187 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.183/mac-arm64/chromedriver-mac-arm64.zip
+2025-08-06 14:31:57,187 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.183/mac-arm64/chromedriver-mac-arm64.zip
+2025-08-06 14:31:59,823 - INFO - Driver downloading response is 200
+2025-08-06 14:33:10,864 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:33:13,567 - INFO - Driver has been saved in cache [/Users/caoxiuqi/.wdm/drivers/chromedriver/mac64/138.0.7204.183]
+2025-08-06 14:33:13,572 - ERROR - 爬虫运行出错: [Errno 8] Exec format error: '/Users/caoxiuqi/.wdm/drivers/chromedriver/mac64/138.0.7204.183/chromedriver-mac-arm64/THIRD_PARTY_NOTICES.chromedriver'
+2025-08-06 14:36:18,299 - INFO - ====== WebDriver manager ======
+2025-08-06 14:36:18,420 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:36:23,818 - ERROR - 爬虫运行出错: Could not reach host. Are you offline?

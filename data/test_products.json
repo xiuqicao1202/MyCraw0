@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Honeywell 便携式空调 - 12000 BTU",
+    "price": "$299.99",
+    "rating": "4.3 out of 5 stars",
+    "reviews": "1,234 customer reviews",
+    "brand": "Honeywell",
+    "features": [
+      "便携式",
+      "12000 BTU",
+      "遥控器",
+      "定时器"
+    ],
+    "timestamp": "2025-08-06 14:37:27"
+  },
+  {
+    "title": "LEVOIT 空气净化器 Core 300",
+    "price": "$99.99",
+    "rating": "4.6 out of 5 stars",
+    "reviews": "45,678 customer reviews",
+    "brand": "LEVOIT",
+    "features": [
+      "HEPA过滤",
+      "静音运行",
+      "夜灯功能",
+      "智能感应"
+    ],
+    "timestamp": "2025-08-06 14:37:27"
+  },
+  {
+    "title": "Frigidaire 窗式空调 - 6000 BTU",
+    "price": "$199.99",
+    "rating": "4.1 out of 5 stars",
+    "reviews": "892 customer reviews",
+    "brand": "Frigidaire",
+    "features": [
+      "窗式安装",
+      "6000 BTU",
+      "节能模式",
+      "可拆卸过滤网"
+    ],
+    "timestamp": "2025-08-06 14:37:27"
+  },
+  {
+    "title": "Winix 5500-2 空气净化器",
+    "price": "$159.99",
+    "rating": "4.5 out of 5 stars",
+    "reviews": "3,456 customer reviews",
+    "brand": "Winix",
+    "features": [
+      "真HEPA过滤",
+      "活性炭过滤",
+      "PlasmaWave技术",
+      "自动模式"
+    ],
+    "timestamp": "2025-08-06 14:37:27"
+  }
+]

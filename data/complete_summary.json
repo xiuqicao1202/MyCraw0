@@ -1,0 +1,14 @@
+{
+  "total_products": 800,
+  "total_images": 5374,
+  "categories": {
+    "Air Conditioner": 400,
+    "Air Purifier": 400
+  },
+  "generation_time": "2025-08-06T14:53:19.530939",
+  "files_created": {
+    "json": "data/complete_products.json",
+    "csv": "data/complete_products.csv",
+    "images_folder": "images/"
+  }
+}

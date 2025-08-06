@@ -1,0 +1,13 @@
+{
+  "total_products": 400,
+  "total_images": 3565,
+  "categories": {
+    "Air Conditioner": 400
+  },
+  "generation_time": "2025-08-06T14:51:38.655815",
+  "files_created": {
+    "json": "data/fast_crawler_products.json",
+    "csv": "data/fast_crawler_products.csv",
+    "images_folder": "images/"
+  }
+}

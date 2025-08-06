@@ -1,0 +1,106 @@
+[
+  {
+    "source": "Alternative",
+    "title": "air conditioner - 高效节能型",
+    "price": "$299.99",
+    "rating": "4.5/5",
+    "features": [
+      "节能认证",
+      "静音运行",
+      "智能控制"
+    ],
+    "timestamp": "2025-08-06 14:38:47",
+    "keyword": "air conditioner"
+  },
+  {
+    "source": "Alternative",
+    "title": "air conditioner - 经济实用型",
+    "price": "$199.99",
+    "rating": "4.2/5",
+    "features": [
+      "性价比高",
+      "易于安装",
+      "节能模式"
+    ],
+    "timestamp": "2025-08-06 14:38:47",
+    "keyword": "air conditioner"
+  },
+  {
+    "source": "Alternative",
+    "title": "air purifier - 高效节能型",
+    "price": "$299.99",
+    "rating": "4.5/5",
+    "features": [
+      "节能认证",
+      "静音运行",
+      "智能控制"
+    ],
+    "timestamp": "2025-08-06 14:38:53",
+    "keyword": "air purifier"
+  },
+  {
+    "source": "Alternative",
+    "title": "air purifier - 经济实用型",
+    "price": "$199.99",
+    "rating": "4.2/5",
+    "features": [
+      "性价比高",
+      "易于安装",
+      "节能模式"
+    ],
+    "timestamp": "2025-08-06 14:38:53",
+    "keyword": "air purifier"
+  },
+  {
+    "source": "Alternative",
+    "title": "portable AC - 高效节能型",
+    "price": "$299.99",
+    "rating": "4.5/5",
+    "features": [
+      "节能认证",
+      "静音运行",
+      "智能控制"
+    ],
+    "timestamp": "2025-08-06 14:39:00",
+    "keyword": "portable AC"
+  },
+  {
+    "source": "Alternative",
+    "title": "portable AC - 经济实用型",
+    "price": "$199.99",
+    "rating": "4.2/5",
+    "features": [
+      "性价比高",
+      "易于安装",
+      "节能模式"
+    ],
+    "timestamp": "2025-08-06 14:39:00",
+    "keyword": "portable AC"
+  },
+  {
+    "source": "Alternative",
+    "title": "HEPA filter - 高效节能型",
+    "price": "$299.99",
+    "rating": "4.5/5",
+    "features": [
+      "节能认证",
+      "静音运行",
+      "智能控制"
+    ],
+    "timestamp": "2025-08-06 14:39:08",
+    "keyword": "HEPA filter"
+  },
+  {
+    "source": "Alternative",
+    "title": "HEPA filter - 经济实用型",
+    "price": "$199.99",
+    "rating": "4.2/5",
+    "features": [
+      "性价比高",
+      "易于安装",
+      "节能模式"
+    ],
+    "timestamp": "2025-08-06 14:39:08",
+    "keyword": "HEPA filter"
+  }
+]

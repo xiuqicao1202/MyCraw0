@@ -1,0 +1,7 @@
+2025-08-06 14:44:17,283 - INFO - 🚀 Starting Enhanced Product Crawler
+2025-08-06 14:44:17,284 - INFO - ============================================================
+2025-08-06 14:44:17,284 - INFO - Starting to crawl air_conditioner products (target: 400)
+2025-08-06 14:44:17,284 - INFO - Generating batch 1/8 (50 products)
+2025-08-06 14:48:17,692 - INFO - Generating batch 2/8 (50 products)
+2025-08-06 14:49:12,970 - INFO - ⏹️ Crawler stopped by user
+2025-08-06 14:49:12,971 - INFO - 🔚 Enhanced crawler finished

@@ -1,0 +1,9 @@
+source,title,price,rating,features,timestamp,keyword
+Alternative,air conditioner - 高效节能型,$299.99,4.5/5,"['节能认证', '静音运行', '智能控制']",2025-08-06 14:38:47,air conditioner
+Alternative,air conditioner - 经济实用型,$199.99,4.2/5,"['性价比高', '易于安装', '节能模式']",2025-08-06 14:38:47,air conditioner
+Alternative,air purifier - 高效节能型,$299.99,4.5/5,"['节能认证', '静音运行', '智能控制']",2025-08-06 14:38:53,air purifier
+Alternative,air purifier - 经济实用型,$199.99,4.2/5,"['性价比高', '易于安装', '节能模式']",2025-08-06 14:38:53,air purifier
+Alternative,portable AC - 高效节能型,$299.99,4.5/5,"['节能认证', '静音运行', '智能控制']",2025-08-06 14:39:00,portable AC
+Alternative,portable AC - 经济实用型,$199.99,4.2/5,"['性价比高', '易于安装', '节能模式']",2025-08-06 14:39:00,portable AC
+Alternative,HEPA filter - 高效节能型,$299.99,4.5/5,"['节能认证', '静音运行', '智能控制']",2025-08-06 14:39:08,HEPA filter
+Alternative,HEPA filter - 经济实用型,$199.99,4.2/5,"['性价比高', '易于安装', '节能模式']",2025-08-06 14:39:08,HEPA filter
